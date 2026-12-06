@@ -44,7 +44,7 @@ dependencies = [
     # 50.0.0 fixes CVE-2026-69247. Consumers pinned to a tag inherit this
     # range verbatim, so the floor here is what keeps them off the
     # vulnerable releases.
-    "cryptography>=50.0.0,<51.0.0",
+    "cryptography>=50.0.0,<52.0.0",
     # CLI surface: make_cli + the bg-mcpcore scaffolder console script.
     "typer>=0.15.0,<1.0.0",
     # Disk-backed encrypted OAuth-state store in core; Redis is the [redis] extra.
